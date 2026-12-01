@@ -135,9 +135,9 @@ new Vue({
     ],
     // Bebidas
     bebidas: [
-      { name: 'Gaseosa 250 ml', price: 3000 },
-      { name: 'Gaseosa 400 ml', price: 4000 },
-      { name: 'Gaseosa 1.5 L', price: 8000 },
+      { name: 'Gaseosa 250 ml', price: 4000 },
+      { name: 'Gaseosa 400 ml', price: 5000 },
+      { name: 'Gaseosa 1.5 L', price: 9000 },
     
     ],
     // Carrito
@@ -181,7 +181,7 @@ new Vue({
           // Alguno gourmet => $17.000
           if (s[0] && s[1]) {
             const isGourmet = s[0].type === 'gourmet' || s[1].type === 'gourmet';
-            precio = isGourmet ? 24000 : 24000;
+            precio = isGourmet ? 25000 : 25000;
           }
           break;
         case 'mediana':
@@ -190,9 +190,9 @@ new Vue({
           // Al menos uno gourmet => $48.000
           if (s[0] && s[1]) {
             if (s[0].type === 'clasica' && s[1].type === 'clasica') {
-              precio = 48000;
+              precio = 50000;
             } else {
-              precio = 48000;
+              precio = 50000;
             }
           }
           break;
@@ -205,7 +205,7 @@ new Vue({
               s[0].type === 'gourmet' ||
               s[1].type === 'gourmet' ||
               s[2].type === 'gourmet';
-            precio = isGourmet ? 75000 : 75000;
+            precio = isGourmet ? 79000 : 79000;
           }
           break;
       }
