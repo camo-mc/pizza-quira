@@ -307,16 +307,16 @@ src="https://www.facebook.com/tr?id=1339906767121398&ev=PageView&noscript=1"
 
       <!-- Hamburguesas -->
       <div class="categoria">
-        <h3>Hamburguesas ($20.000)</h3>
+        <h3>Hamburguesas ($22.000)</h3>
         <div
           class="producto"
           v-for="(hamburguesa, idx) in hamburguesas"
           :key="hamburguesa.name"
         >
-          <h4>{{ hamburguesa.name }} - $20.000</h4>
+          <h4>{{ hamburguesa.name }} - $22.000</h4>
           <!-- Botones Agregar / Ver ingredientes -->
           <div class="producto-buttons">
-            <button @click="agregarProducto(hamburguesa.name, 15000)">
+            <button @click="agregarProducto(hamburguesa.name, 16000)">
               Agregar
             </button>
             <button @click="hamburguesa.showIng = !hamburguesa.showIng">
@@ -331,15 +331,15 @@ src="https://www.facebook.com/tr?id=1339906767121398&ev=PageView&noscript=1"
 
       <!-- Pizza Dog -->
       <div class="categoria">
-        <h3>Pizza Dog ($15.000)</h3>
+        <h3>Pizza Dog ($16.000)</h3>
         <div
           class="producto"
           v-for="(pDog, idx) in pizzaDogs"
           :key="pDog.name"
         >
-          <h4>{{ pDog.name }} - $15.000</h4>
+          <h4>{{ pDog.name }} - $16.000</h4>
           <div class="producto-buttons">
-            <button @click="agregarProducto(pDog.name, 15000)">Agregar</button>
+            <button @click="agregarProducto(pDog.name, 16000)">Agregar</button>
             <button @click="pDog.showIng = !pDog.showIng">Ver</button>
           </div>
           <p v-if="pDog.showIng" class="ingredientes-list">
